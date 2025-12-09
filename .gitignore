@@ -1,0 +1,23 @@
+# python env & cache
+.venv/
+__pycache__/
+*.pyc
+
+# data / embeddings / results
+data/
+embeddings/
+results/
+checkpoints/
+
+# your big experiment dirs
+vit_bert_coco_sigmoid_bs32_ep1/
+vit_bert_coco_sigmoid_bs32_ep3/
+vit_bert_coco_sigmoid_bs32_ep5/
+vit_bert_coco_sigmoid_bs32x64_ep5/
+vit_bert_coco_sigmoid_bs32x128_ep3/
+vit_bert_coco_sigmoid_bs64x32_ep2/
+
+# model weights
+*.pt
+*.pth
+*.ckpt
